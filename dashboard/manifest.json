@@ -1,0 +1,9 @@
+{
+  "name": "gh-guard",
+  "label": "GH Guard",
+  "description": "Pre-submit GitHub duplicate checks and PR-issue suggestions",
+  "version": "0.1.4",
+  "icon": "Github",
+  "tab": { "hidden": true },
+  "api": "plugin_api.py"
+}

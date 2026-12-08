@@ -1,0 +1,17 @@
+name: gh-guard
+label: GH Guard
+version: 0.1.4
+requires_hermes: ">=0.22.0"
+kind: standalone
+description: "Pre-submit GitHub checks: find likely duplicate issues/PRs with deep content scanning and suggest open issues worth turning into PRs. Read-only; honest, human-friendly guidance instead of auto-writes."
+author: cruzlxyz
+provides_tools:
+  - gh_find_duplicate_issues
+  - gh_find_duplicate_prs
+  - gh_suggest_pr_issues
+requires_env: []
+optional_env:
+  - name: GITHUB_TOKEN
+    description: "GitHub token for REST API. If unset, the plugin falls back to the logged-in gh CLI, then public access."
+    prompt: "GitHub token (optional — leave blank to use gh CLI)"
+    password: true
